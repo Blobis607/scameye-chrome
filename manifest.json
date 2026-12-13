@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "ScamEye for Chrome",
+  "version": "0.1.0",
+  "description": "Highlight a message, right-click, and check it for scam red flags.",
+  "permissions": ["contextMenus"],
+  "background": { "service_worker": "background.js" },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "ScamEye",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
+  }
+}

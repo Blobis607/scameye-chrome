@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="only light">
+  <title>ScamEye</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon32.png" alt="" width="28" height="28">
+    <h1>ScamEye</h1>
+  </header>
+
+  <main>
+    <section id="verdict" class="verdict" data-verdict="none">
+      <p id="verdict-label" class="verdict-label"></p>
+      <p id="verdict-confidence" class="verdict-confidence"></p>
+      <p id="explanation" class="explanation"></p>
+    </section>
+
+    <div id="actions" class="actions" hidden>
+      <button type="button" id="copy-btn">Copy warning</button>
+      <button type="button" id="lang-btn" aria-pressed="false">Read in Pidgin</button>
+    </div>
+    <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+
+    <section id="flags" class="card" hidden>
+      <h2>Red flags found</h2>
+      <ul id="flag-list"></ul>
+    </section>
+
+    <section id="steps" class="card" hidden>
+      <h2>What to do</h2>
+      <ul id="step-list"></ul>
+    </section>
+
+    <details class="card">
+      <summary>The message you highlighted</summary>
+      <blockquote id="message"></blockquote>
+    </details>
+
+    <p class="footnote">Checked on this device. Nothing was sent anywhere. ScamEye can be wrong, so when in doubt, call the company on its official number.</p>
+  </main>
+
+  <script src="rules.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
