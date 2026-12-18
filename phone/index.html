@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="only light">
+  <meta name="theme-color" content="#ffd60a">
+  <meta name="description" content="Share a suspicious message to ScamEye and see its scam red flags. Checked on your phone.">
+  <title>ScamEye</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="../icons/icon32.png">
+  <link rel="apple-touch-icon" href="../icons/icon192.png">
+  <link rel="stylesheet" href="../popup.css">
+  <link rel="stylesheet" href="phone.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon32.png" alt="" width="28" height="28">
+    <h1>ScamEye</h1>
+  </header>
+
+  <main>
+    <section class="card intro" id="intro">
+      <label for="message-input" class="input-label">Paste or share a message to check</label>
+      <textarea id="message-input" rows="5" maxlength="2000" placeholder="Paste the message here…"></textarea>
+      <button type="button" id="check-btn" class="primary">Check message</button>
+      <p id="input-error" class="input-error" role="alert"></p>
+      <p class="hint" id="share-hint">Tip: on Android, add ScamEye to your home screen. Then share any message to <b>ScamEye</b> from WhatsApp or Messages.</p>
+    </section>
+
+    <div id="result" hidden>
+      <section id="verdict" class="verdict" data-verdict="none" aria-live="polite">
+        <p id="verdict-label" class="verdict-label"></p>
+        <p id="verdict-confidence" class="verdict-confidence"></p>
+        <p id="explanation" class="explanation"></p>
+      </section>
+
+      <div class="actions">
+        <button type="button" id="copy-btn">Share warning</button>
+        <button type="button" id="lang-btn" aria-pressed="false">Read in Pidgin</button>
+      </div>
+      <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+
+      <section id="flags" class="card" hidden>
+        <h2>Red flags found</h2>
+        <ul id="flag-list"></ul>
+      </section>
+
+      <section id="steps" class="card" hidden>
+        <h2>What to do</h2>
+        <ul id="step-list"></ul>
+      </section>
+
+      <button type="button" id="again-btn" class="secondary">Check another message</button>
+    </div>
+
+    <p class="footnote">Checked on this phone. Nothing is sent anywhere or saved. ScamEye can be wrong, so when in doubt, call the company on its official number.</p>
+  </main>
+
+  <script src="../rules.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

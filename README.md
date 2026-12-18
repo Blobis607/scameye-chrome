@@ -26,7 +26,19 @@ Built for **GenHacks 2026** (track: AI, Agentic Systems, Cybersecurity, and Dev 
 3. Click **Load unpacked** and choose the `scameye-chrome` folder.
 4. Highlight any text on a page, right-click, and choose **Check with ScamEye**.
 
-Works in desktop Chrome. Chrome on Android and iPhone doesn't support extensions; on a phone, use the website [scameye.vercel.app](https://scameye.vercel.app).
+Works in desktop Chrome. Chrome on Android and iPhone doesn't support extensions, so phones get the phone version below.
+
+## Phone version (Android Share menu)
+
+The `phone/` folder is a small installable web app with the same rules and result screen.
+
+1. On an Android phone, open **https://blobis607.github.io/scameye-chrome/phone/** in Chrome.
+2. Tap **⋮ → Add to home screen** (or **Install app**).
+3. In WhatsApp, Messages or any app, share a suspicious message and choose **ScamEye**. The verdict appears straight away.
+
+It also works by pasting a message, and it works offline after the first visit. The **Share warning** button opens the phone's share sheet, so you can warn a WhatsApp group in two taps.
+
+iPhone can't add web apps to its Share menu (Safari doesn't support the Web Share Target API), so on iPhone, paste the message instead.
 
 ## How it works
 
@@ -38,6 +50,7 @@ Works in desktop Chrome. Chrome on Android and iPhone doesn't support extensions
 | `rules.js` | The scam checker: patterns for Nigerian and African scams, scored into a verdict |
 | `tests/` | Automated tests for the rules |
 | `examples.js` | Only used by `tests/rules.test.js` (the extension doesn't load it) |
+| `phone/` | The phone version: `index.html`, `app.js`, `phone.css`, `manifest.webmanifest` (with `share_target`) and `sw.js` (offline) |
 
 ## The rules
 

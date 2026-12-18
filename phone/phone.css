@@ -1,0 +1,72 @@
+/* Extra styles for the phone version. The shared look comes from ../popup.css. */
+
+body {
+  min-height: 100vh;
+}
+
+.intro {
+  margin-top: 0;
+}
+
+.input-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 16px; /* 16px stops phones from zooming in when typing */
+  line-height: 1.4;
+  color: #111;
+  background: #fff;
+  border: 2px solid #111;
+  border-radius: 10px;
+  resize: vertical;
+}
+
+button.primary,
+button.secondary {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  padding: 14px;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 800;
+  border: 2px solid #111;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+button.primary {
+  color: #fff;
+  background: #111;
+}
+
+button.secondary {
+  color: #111;
+  background: #fff;
+}
+
+.input-error {
+  margin: 8px 0 0;
+  min-height: 1em;
+  font-size: 13px;
+  font-weight: 700;
+  color: #b71c1c;
+}
+
+.hint {
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.actions button {
+  min-height: 48px; /* easy to tap */
+}
