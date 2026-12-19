@@ -44,6 +44,10 @@ main {
   border: 2px solid #111;
   border-radius: 12px;
   background: #fff;
+  color: #111;
+  /* Keep the red / orange / white meaning even when Windows contrast themes
+     are on. The rest of the page still follows the user's contrast colours. */
+  forced-color-adjust: none;
 }
 
 .verdict[data-verdict="scam"] {
